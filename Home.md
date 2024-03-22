@@ -16,7 +16,7 @@ Every program is run in it's own environment, you can't access other programs, t
 
 ## API Functions/Variables
 
-**Note: In SpeedOSthe British version of colour is always used (not color)!**
+**Note: In SpeedOS the British version of colour is always used (not color)!**
 
 - ToolBarColour
 - ToolBarTextColour
