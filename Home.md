@@ -78,6 +78,16 @@ Usage:
 		
 *Programs that use this: Files & About SpeedOS.*
 
+### Helpers
+
+A general library of helper functions, these are heavily used by SpeedOS. A few of the functions are implimented natively in the SpeedOS API.
+
+Usage:
+
+Open */System/API/Helpers* to view the available functions.
+		
+*Programs that use this: SpeedOS Core.*
+
 ### Settings
 
 Allows you to read and write system settings such as the desktop colour.
