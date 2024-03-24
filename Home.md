@@ -2,6 +2,13 @@
 
 SpeedOS has an API that is automatically loaded in to every program when being run as a SpeedOS program. It allows you to do things such as change the title bar colours, access the global file system, close the program and shutdown the computer (which is sandboxed by default).
 
+To use **SpeedOS API** just put *loader*(from `SpeedAPI/loader`) to your application path. Then, put this in *first lines* of your code:
+```
+os.loadAPI("loader")
+SpeedOS = loader.OS()
+```
+Now, you can use **SpeedOS API**!
+
 ## How SpeedOS Programs Run
 
 *While not essential, it's probably best to understand how programs are run in SpeedOS and the sandboxed environment they run in. If you don't need to know or already know, skip to the next section.*
@@ -9,11 +16,11 @@ SpeedOS has an API that is automatically loaded in to every program when being r
 Every program is run in it's own environment, you can't access other programs, the global file system or control the computer by default. When you call a function such as os.shutdown the program is terminated, but the computer does not shutdown. In the case of the file system, to prevent programs breaking using ```fs.open('/important_file', 'r')``` will open a file within the program's bundle. The program's bundle is the folder in which the icon, startup and other files live. Any temporary, settings or simliar files should go within this folder, so use fs.open. However, if you want to access, for example, the Documents folder you need to use the SpeedOS.FS API (described below).
 
 **When using any of the SpeedOS APIs always wrap an if statement, such as the one below, around the call to prevent crashes on non-SpeedOS systems**
-
-	if SpeedOS then
-		fs = SpeedOS.FS
-	end
-
+```
+if SpeedOS then
+    fs = SpeedOS.FS
+end
+```
 ## API Functions/Variables
 
 **Note: In SpeedOS the British version of colour is always used (not color)!**
