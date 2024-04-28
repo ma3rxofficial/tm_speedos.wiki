@@ -187,7 +187,7 @@ If all your files are in the global file system then place this at the top of yo
 		fs = SpeedOS.FS
 	end
 		
-*Programs that use this: App Store, LuaIDE, Shell, Sketch, Transmit, Files & more.*
+*Programs that use this: Checker, LuaIDE, Shell, Sketch, Transmit, Files & more.*
 
 ### OSRun
 
@@ -332,7 +332,7 @@ Usage:
 		SpeedOS.RequestRunAtStartup()
 	end
 	
-*Programs that use this: Ultimate Door Lock
+*Programs that use this: no
 
 
 ### DoesRunAtStartup
@@ -345,4 +345,4 @@ Usage:
 	        --Runs at startup
 	end
 	
-*Programs that use this: Ultimate Door Lock
+*Programs that use this: no
